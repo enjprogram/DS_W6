@@ -1,1 +1,1 @@
-# DS_W6
+# DS_W6: time-series analysis
